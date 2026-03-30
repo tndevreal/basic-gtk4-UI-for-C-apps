@@ -1,0 +1,84 @@
+window {
+    background: #121212;
+    color: #e0e0e0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 14px;
+}
+
+stacksidebar {
+    background: #1a1a1a;
+    padding: 12px;
+    border-right: 1px solid #222;
+}
+
+stacksidebar row {
+    padding: 10px 14px;
+    margin: 4px 0;
+    border-radius: 6px;
+    color: #bdbdbd;
+    transition: background 150ms ease, color 150ms ease;
+}
+
+stacksidebar row:hover {
+    background: #263238;
+    color: #fff;
+}
+
+stacksidebar row:selected {
+    background: #0d47a1; /* Blue accent */
+    color: #fff;
+    font-weight: bold;
+}
+
+button {
+    background: #1e1e1e;
+    color: #e0e0e0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    border: 1px solid #333;
+    transition: background 150ms ease, color 150ms ease, border 150ms ease;
+}
+
+button:hover {
+    background: #0d47a1;
+    border-color: #0d47a1;
+    color: white;
+}
+
+button:active {
+    background: #1565c0;
+    border-color: #1565c0;
+}
+
+.footer {
+    color: #888;
+    padding: 10px;
+    font-size: 12px;
+    border-top: 1px solid #333;
+    margin-top: 20px;
+}
+
+box {
+    padding: 20px;
+}
+
+label {
+    color: #e0e0e0;
+}
+
+scrollbar slider {
+    background: #333;
+    border-radius: 4px;
+}
+
+scrollbar slider:hover {
+    background: #444;
+}
+
+scrollbar trough {
+    background: #1a1a1a;
+}
+
+* {
+    transition: background 150ms ease, color 150ms ease, border 150ms ease;
+}
